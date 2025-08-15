@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../config.php'; $path='users'; if(isset($_GET['id'])){ $path.='/'.urlencode($_GET['id']); } forward_to_flask($path);

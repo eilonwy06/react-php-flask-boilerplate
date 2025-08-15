@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../config.php'; forward_to_flask('login');
